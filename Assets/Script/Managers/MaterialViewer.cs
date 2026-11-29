@@ -25,8 +25,15 @@ public class MaterialViewer : MonoBehaviour
         nextButton.onClick.AddListener(Next);
         backButton.onClick.AddListener(Back);
 
-        lessonPanel.SetActive(true);    // pastikan pilihan lesson tampil di awal
-        materialPanel.SetActive(false);
+        // Script ini menempel di MaterialPanel yang nonaktif saat scene dimuat, sehingga
+        // Start() baru berjalan ketika OpenLesson() pertama kali mengaktifkan panel.
+        // Kalau panel langsung direset di sini, ketukan pertama pada lesson tertutup lagi
+        // dan siswa harus mengetuk dua kali. Jadi reset hanya jika belum ada lesson dibuka.
+        if (currentPages == null)
+        {
+            lessonPanel.SetActive(true);    // pastikan pilihan lesson tampil di awal
+            materialPanel.SetActive(false);
+        }
     }
 
     public void OpenLesson(int lessonIndex)

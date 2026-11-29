@@ -13,6 +13,10 @@ public class MusicManager : MonoBehaviour
 
     private AudioSource audioSource;
 
+    // true = siswa mematikan musik lewat tombol musik. Berlaku di semua scene
+    // sampai musik dinyalakan lagi (tidak tersimpan setelah aplikasi ditutup).
+    public static bool Dimatikan;
+
     void Awake()
     {
         // pastikan cuma ada satu MusicManager
@@ -45,11 +49,21 @@ public class MusicManager : MonoBehaviour
     {
         AudioClip targetClip = IsGameScene(sceneName) ? gameMusic : menuMusic;
 
-        // kalau lagu yang benar sudah diputar, jangan restart
-        if (audioSource.clip == targetClip && audioSource.isPlaying)
+        bool gantiLagu = audioSource.clip != targetClip;
+        if (gantiLagu)
+        {
+            audioSource.Stop();
+            audioSource.clip = targetClip;
+        }
+
+        // Musik dimatikan siswa: jangan dinyalakan lagi saat pindah scene.
+        if (Dimatikan)
             return;
 
-        audioSource.clip = targetClip;
+        // kalau lagu yang benar sudah diputar, jangan restart
+        if (!gantiLagu && audioSource.isPlaying)
+            return;
+
         audioSource.Play();
     }
 

@@ -496,6 +496,8 @@ GameObject:
   - component: {fileID: 723355826}
   - component: {fileID: 723355825}
   - component: {fileID: 723355824}
+  - component: {fileID: 723355827}
+  - component: {fileID: 723355828}
   m_Layer: 5
   m_Name: MusicButton
   m_TagString: Untagged
@@ -565,7 +567,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 723355825}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 723355827}
+        m_TargetAssemblyTypeName: MusicToggle, Assembly-CSharp
+        m_MethodName: ToggleMusic
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &723355825
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -604,6 +618,34 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 723355822}
   m_CullTransparentMesh: 1
+--- !u!114 &723355827
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 723355822}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c8edd00a8ad1cd4b969f6b9ff753897, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MusicToggle
+  musicIcon: {fileID: 0}
+  musicOnSprite: {fileID: 0}
+  musicOffSprite: {fileID: 0}
+--- !u!114 &723355828
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 723355822}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6616c0566d5099c42aeeb0e222e4e11c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TetapDiLayar
+  jarakTepi: 12
 --- !u!1 &755063797
 GameObject:
   m_ObjectHideFlags: 0
@@ -1344,10 +1386,10 @@ RectTransform:
   m_LocalScale: {x: 0.8575542, y: 0.8575542, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1448169264}
-  - {fileID: 723355823}
   - {fileID: 1092300533}
   - {fileID: 399311822}
+  - {fileID: 723355823}
+  - {fileID: 1448169264}
   m_Father: {fileID: 2107463579}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -1380,6 +1422,7 @@ GameObject:
   - component: {fileID: 1448169267}
   - component: {fileID: 1448169266}
   - component: {fileID: 1448169265}
+  - component: {fileID: 1448169268}
   m_Layer: 5
   m_Name: ButtonBack
   m_TagString: Untagged
@@ -1500,6 +1543,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1448169263}
   m_CullTransparentMesh: 1
+--- !u!114 &1448169268
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1448169263}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6616c0566d5099c42aeeb0e222e4e11c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TetapDiLayar
+  jarakTepi: 12
 --- !u!1 &1969800818
 GameObject:
   m_ObjectHideFlags: 0

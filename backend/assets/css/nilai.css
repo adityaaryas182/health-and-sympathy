@@ -896,3 +896,56 @@ details.rinci[open] > summary {
         white-space: normal;
     }
 }
+
+/* ---------- Visualisasi pretest & posttest (pretest.php) ---------- */
+.viz-card { --viz-pre: #34b8a9; --viz-post: #00665c; --viz-ink: #1f2d2c; --viz-ink-2: #5b6b6a; --viz-line: #e3e8e7; }
+.viz-svg { display: block; width: 100%; height: auto; font-family: inherit; }
+.viz-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.viz-judul { font-size: 15px; margin: 0 0 8px; color: var(--viz-ink); }
+.viz-legend { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; font-size: 13px; color: var(--viz-ink-2); }
+.viz-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.viz-sumbu { stroke: #b9c4c3; stroke-width: 1; }
+.viz-tick { font-size: 13px; fill: var(--viz-ink-2); }
+.viz-nilai { font-size: 13px; font-weight: 600; fill: var(--viz-ink); }
+.viz-pre { fill: #ffffff; stroke: var(--viz-pre); stroke-width: 2.5; }
+.viz-post { fill: var(--viz-post); stroke: #ffffff; stroke-width: 2; }
+.viz-batang-pre { fill: var(--viz-pre); }
+.viz-batang-post { fill: var(--viz-post); }
+.viz-batang-g:hover path { opacity: .85; }
+@media (max-width: 992px) { .viz-grid { grid-template-columns: 1fr; } }
+.card.viz-card .viz-judul { font-size: 17px; line-height: 1.3; margin: 0 0 10px; }
+/* bagian Perbandingan Pretest & Posttest di dashboard.php */
+.viz-ringkas { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin: 6px 0 18px; }
+.viz-ringkas div { background: #f5f9f8; border-radius: 12px; padding: 12px 14px; }
+.viz-ringkas span { display: block; font-size: 12.5px; color: var(--viz-ink-2); margin-bottom: 4px; }
+.viz-ringkas strong { font-size: 17px; color: var(--viz-ink); }
+.viz-grid-dalam { gap: 16px; }
+.viz-panel { border: 1px solid var(--viz-line); border-radius: 14px; padding: 14px 16px 6px; min-width: 0; }
+.viz-tick-kelompok { font-size: 13px; fill: var(--viz-ink); }
+@media (max-width: 1200px) { .viz-ringkas { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 768px) { .viz-ringkas { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.viz-nilai-besar { font-size: 15px; }
+.viz-kepala { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+.viz-kepala h2 { margin: 0; }
+.viz-ringkas-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.viz-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+/* kotak "Cara membaca" yang bisa dibuka-tutup */
+.cara-baca { margin-top: 16px; background: #f5f9f8; border-radius: 12px; padding: 4px 16px; }
+.cara-baca summary { cursor: pointer; font-weight: 600; color: #16867c; padding: 10px 0; }
+.cara-baca ul { margin: 0 0 12px; padding-left: 20px; line-height: 1.7; color: #3e4f4e; font-size: 14px; }
+@media (max-width: 992px) { .viz-grid-2, .viz-ringkas-2 { grid-template-columns: 1fr; } }
+/* bagian Cara Kerja Algoritma BKT (dashboard.php) */
+.bkt-param { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; margin: 8px 0 18px; }
+.bkt-param div { background: #f5f9f8; border-radius: 12px; padding: 12px 14px; }
+.bkt-param span { display: block; font-size: 12.5px; color: var(--viz-ink-2); }
+.bkt-param strong { display: block; font-size: 18px; color: var(--viz-ink); margin: 2px 0; }
+.bkt-param small { display: block; font-size: 12px; color: var(--viz-ink-2); line-height: 1.4; }
+.bkt-sub { font-size: 13.5px; color: var(--viz-ink-2); margin: -4px 0 8px; }
+.bkt-label { font-size: 13.5px; fill: var(--viz-ink); }
+.bkt-ket { font-size: 11.5px; fill: var(--viz-ink-2); }
+.bkt-bar-menguasai { fill: #2a9d8f; }
+.bkt-bar-cukup { fill: #e0a100; }
+.bkt-bar-belum { fill: #d64545; }
+@media (max-width: 1200px) { .bkt-param { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 768px) { .bkt-param { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.sel-pknow { display: block; font-size: 11px; font-weight: 500; opacity: .8; margin-top: 2px; white-space: nowrap; }

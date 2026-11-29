@@ -40,8 +40,8 @@ function kelasKategori($kategori)
 function teksSyaratKategori()
 {
     return [
-        'Menguasai' => 'P-Know ≥ ' . persen(BKT_MASTERY) . '% dan nilai ≥ ' . NILAI_MENGUASAI,
-        'Cukup Menguasai' => 'P-Know ≥ ' . persen(BKT_CUKUP) . '% dan nilai ≥ ' . NILAI_CUKUP,
+        'Menguasai' => 'P-Know ≥ ' . angka(BKT_MASTERY) . ' dan nilai ≥ ' . NILAI_MENGUASAI,
+        'Cukup Menguasai' => 'P-Know ≥ ' . angka(BKT_CUKUP) . ' dan nilai ≥ ' . NILAI_CUKUP,
         'Belum Menguasai' => 'selain itu',
     ];
 }

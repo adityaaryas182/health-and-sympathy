@@ -353,11 +353,11 @@ RectTransform:
   - {fileID: 29688455}
   m_Father: {fileID: 1725439458}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 1, y: 0.5}
-  m_AnchorMax: {x: 1, y: 0.5}
-  m_AnchoredPosition: {x: -350, y: -40}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 20, y: -40}
   m_SizeDelta: {x: 700, y: 200}
-  m_Pivot: {x: 1, y: 0.5}
+  m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &91440714
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -469,7 +469,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &168331993
 RectTransform:
   m_ObjectHideFlags: 0
@@ -974,11 +974,11 @@ RectTransform:
   - {fileID: 804438291}
   m_Father: {fileID: 1725439458}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0.5}
-  m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 350, y: -40}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -20, y: -40}
   m_SizeDelta: {x: 700, y: 200}
-  m_Pivot: {x: 0, y: 0.5}
+  m_Pivot: {x: 1, y: 0.5}
 --- !u!114 &465465331
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1570,7 +1570,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f97777b01f9e3354c869d0d268ae612e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::QuizTrigger
-  quizId: 2
+  nomorTrap: 2
 --- !u!58 &567068459
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -1947,6 +1947,7 @@ MonoBehaviour:
   - {fileID: 588484168}
   - {fileID: 1516614753}
   fruitsPerLife: 2
+  gameOverDelay: 1
 --- !u!114 &584669248
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2337,7 +2338,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f97777b01f9e3354c869d0d268ae612e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::QuizTrigger
-  quizId: 5
+  nomorTrap: 5
 --- !u!58 &622979111
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -3485,6 +3486,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9a1793567cf325149be714a5d2b9f030, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FruitCollectible
+  fruitValue: 1
 --- !u!1 &987043367
 GameObject:
   m_ObjectHideFlags: 0
@@ -3625,6 +3627,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9a1793567cf325149be714a5d2b9f030, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FruitCollectible
+  fruitValue: 1
 --- !u!1 &996962483
 GameObject:
   m_ObjectHideFlags: 0
@@ -3795,11 +3798,11 @@ RectTransform:
   - {fileID: 996962484}
   m_Father: {fileID: 1725439458}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 350, y: 80}
+  m_AnchorMin: {x: 0.5, y: 0}
+  m_AnchorMax: {x: 0.5, y: 0}
+  m_AnchoredPosition: {x: -20, y: 80}
   m_SizeDelta: {x: 700, y: 200}
-  m_Pivot: {x: 0, y: 0}
+  m_Pivot: {x: 1, y: 0}
 --- !u!114 &1009336326
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3930,7 +3933,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 270}
-  m_SizeDelta: {x: 1450, y: 200}
+  m_SizeDelta: {x: 1280, y: 200}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1042740978
 MonoBehaviour:
@@ -4004,11 +4007,11 @@ RectTransform:
   - {fileID: 649357857}
   m_Father: {fileID: 1725439458}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 1, y: 0}
-  m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -350, y: 80}
+  m_AnchorMin: {x: 0.5, y: 0}
+  m_AnchorMax: {x: 0.5, y: 0}
+  m_AnchoredPosition: {x: 20, y: 80}
   m_SizeDelta: {x: 700, y: 200}
-  m_Pivot: {x: 1, y: 0}
+  m_Pivot: {x: 0, y: 0}
 --- !u!114 &1069613013
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7990,7 +7993,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f97777b01f9e3354c869d0d268ae612e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::QuizTrigger
-  quizId: 3
+  nomorTrap: 3
 --- !u!58 &1859909086
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -8225,7 +8228,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f97777b01f9e3354c869d0d268ae612e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::QuizTrigger
-  quizId: 1
+  nomorTrap: 1
 --- !u!1 &1932440609
 GameObject:
   m_ObjectHideFlags: 0
@@ -8272,7 +8275,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f97777b01f9e3354c869d0d268ae612e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::QuizTrigger
-  quizId: 4
+  nomorTrap: 4
 --- !u!58 &1932440612
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -8403,7 +8406,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 170, y: -210}
+  m_AnchoredPosition: {x: 160, y: -210}
   m_SizeDelta: {x: 275, y: 130}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1936945990
@@ -8565,8 +8568,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::QuizManager
   getSoalUrl: http://localhost/backend/api/get_soal.php
   submitJawabanUrl: http://localhost/backend/api/submit_jawaban.php
-  idSiswa: 1
-  gunakanQuizIdDariTrap: 1
+  levelGame: 0
+  idSiswaTesEditor: 0
+  requestTimeout: 10
+  jedaCobaUlang: 2
   quizPanel: {fileID: 1725439457}
   controlPanel: {fileID: 1951040529}
   mobileController: {fileID: 584669248}
@@ -8580,8 +8585,17 @@ MonoBehaviour:
   feedbackImage: {fileID: 466402479}
   correctSprite: {fileID: 7680820834086852892, guid: 71de9a6cf63b1534cb08dec611d9d4e0, type: 3}
   wrongSprite: {fileID: 6660783624410144326, guid: 8173789dfa282b04d93a528549d2f4a3, type: 3}
+  pembahasanText: {fileID: 0}
+  lanjutButton: {fileID: 0}
+  buatTombolLanjutOtomatis: 1
+  pembahasanDuration: 5
+  ukuranKotakPembahasan: {x: 1450, y: 640}
+  posisiYKotakPembahasan: 70
+  ukuranHurufPembahasanMaks: 44
+  ukuranHurufPembahasanMin: 22
   quizDuration: 30
   feedbackDuration: 1
+  hasilTrapDuration: 2.5
   pauseGameDuringQuiz: 1
   playerHealth: {fileID: 584669247}
   healthPanel: {fileID: 1825239083}
@@ -8728,7 +8742,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 1400, y: 100}
+  m_SizeDelta: {x: 1230, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2146137746
 MonoBehaviour:

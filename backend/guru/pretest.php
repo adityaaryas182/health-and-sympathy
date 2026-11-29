@@ -3,6 +3,7 @@ require_once '../config/database.php';
 require_once '../config/bkt.php';
 require_once 'cek_login.php';
 require_once 'nilai_fungsi.php';
+require_once 'grafik_tes.php';
 
 /** @var mysqli $conn */
 
@@ -189,6 +190,9 @@ if (($_GET['unduh'] ?? '') === 'csv') {
     exit;
 }
 
+// Grafik perbandingan (fungsi bersama di grafik_tes.php, dipakai juga dashboard.php)
+$viz = grafikRingkasTes($data);
+
 // Padatkan spasi template supaya halaman ringan (isi teks tidak berubah).
 ob_start(function ($html) {
     return preg_replace('/\s{2,}/', ' ', $html);
@@ -270,6 +274,28 @@ $pesan = $_GET['pesan'] ?? '';
                 <h3><?= e($ringkas['acuan_pre']); ?> &rarr; <?= e($ringkas['acuan_post']); ?> siswa</h3>
             </div>
         </section>
+
+        <?php if ($viz['rata'] !== ''): ?>
+        <section class="section-gap viz-card viz-kepala">
+            <h2>Perbandingan Pretest &amp; Posttest (Keseluruhan)</h2>
+            <?= legendaTes(); ?>
+        </section>
+
+        <section class="viz-grid section-gap">
+            <div class="card viz-card">
+                <h3 class="viz-judul">Rata-rata Nilai</h3>
+                <?= $viz['rata']; ?>
+            </div>
+            <div class="card viz-card">
+                <h3 class="viz-judul">Siswa Mencapai Nilai Acuan <?= e(NILAI_ACUAN); ?></h3>
+                <?= $viz['acuan']; ?>
+            </div>
+            <div class="card viz-card">
+                <h3 class="viz-judul">Sebaran Kategori N-Gain</h3>
+                <?= $viz['gain']; ?>
+            </div>
+        </section>
+        <?php endif; ?>
 
         <section class="card section-gap">
             <div class="section-header">

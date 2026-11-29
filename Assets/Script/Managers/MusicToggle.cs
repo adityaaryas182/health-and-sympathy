@@ -9,8 +9,16 @@ public class MusicToggle : MonoBehaviour
     public Sprite musicOnSprite;   // opsional
     public Sprite musicOffSprite;  // opsional
 
-    void Start()
+    void OnEnable()
     {
+        CariSumberMusik();
+        PerbaruiIkon();
+    }
+
+    void CariSumberMusik()
+    {
+        if (musicSource != null) return;
+
         GameObject obj = GameObject.FindGameObjectWithTag("BGM");
         if (obj != null)
             musicSource = obj.GetComponent<AudioSource>();
@@ -18,14 +26,29 @@ public class MusicToggle : MonoBehaviour
 
     public void ToggleMusic()
     {
+        CariSumberMusik();
         if (musicSource == null) return;
 
-        if (musicSource.isPlaying)
-            musicSource.Pause();
-        else
-            musicSource.Play();
+        // Status disimpan di MusicManager agar tetap berlaku saat pindah scene.
+        MusicManager.Dimatikan = !MusicManager.Dimatikan;
 
-        if (musicIcon != null)
-            musicIcon.sprite = musicSource.isPlaying ? musicOnSprite : musicOffSprite;
+        if (MusicManager.Dimatikan)
+        {
+            musicSource.Pause();
+        }
+        else
+        {
+            musicSource.UnPause();
+            if (!musicSource.isPlaying)
+                musicSource.Play();
+        }
+
+        PerbaruiIkon();
+    }
+
+    void PerbaruiIkon()
+    {
+        if (musicIcon != null && musicOnSprite != null && musicOffSprite != null)
+            musicIcon.sprite = MusicManager.Dimatikan ? musicOffSprite : musicOnSprite;
     }
 }
