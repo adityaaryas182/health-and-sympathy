@@ -38,7 +38,8 @@ public class PlayerHealth : MonoBehaviour
         UpdateHeartUI();
     }
 
-    // Dipanggil QuizManager saat jawaban salah atau timer habis.
+    // Dipanggil QuizManager di akhir trap bila hasilnya Belum Menguasai
+    // (bukan setiap jawaban salah / timer habis).
     public void LoseLife()
     {
         if (IsDead || CurrentLives <= 0)
