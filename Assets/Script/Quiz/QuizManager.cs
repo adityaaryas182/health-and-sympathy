@@ -91,10 +91,11 @@ public class QuizManager : MonoBehaviour
 {
     public static QuizManager Instance;
 
-    [Header("Backend")]
-    public string getSoalUrl = "http://localhost/backend/api/get_soal.php";
-    public string submitJawabanUrl = "http://localhost/backend/api/submit_jawaban.php";
+    // Alamat server diatur di ApiConfig.cs.
+    public string getSoalUrl => ApiConfig.Url("get_soal.php");
+    public string submitJawabanUrl => ApiConfig.Url("submit_jawaban.php");
 
+    [Header("Backend")]
     [Tooltip("Level game (= materi). 0 = otomatis dari nama scene, misal \"Level 02\" -> 2.")]
     [SerializeField] private int levelGame = 0;
 

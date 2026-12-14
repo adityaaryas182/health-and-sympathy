@@ -62,8 +62,8 @@ public class ProgresBKTPanel : MonoBehaviour
         public ProgresData data;
     }
 
-    [Header("Server")]
-    [SerializeField] private string progresUrl = "http://localhost/backend/api/progres_siswa.php";
+    // Alamat server diatur di ApiConfig.cs.
+    private string progresUrl => ApiConfig.Url("progres_siswa.php");
 
     [Header("Tampilan")]
     [SerializeField] private KolomLevel[] kolom;

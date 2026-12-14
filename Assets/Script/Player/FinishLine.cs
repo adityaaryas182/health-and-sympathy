@@ -5,9 +5,8 @@ public class FinishLine : MonoBehaviour
     [Header("UI Kemenangan")]
     [SerializeField] private GameObject winPanel;
 
-    [Header("Konfigurasi Server")]
-    [Tooltip("Kosong = otomatis memakai folder API yang sama dengan QuizManager.")]
-    [SerializeField] private string submitNilaiUrl = "http://localhost/backend/api/submit_nilai.php";
+    // Alamat server diatur di ApiConfig.cs.
+    private string submitNilaiUrl => ApiConfig.Url("submit_nilai.php");
 
     private bool sudahSelesai = false;
 

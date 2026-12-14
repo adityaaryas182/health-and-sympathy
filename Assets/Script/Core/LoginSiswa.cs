@@ -15,10 +15,8 @@ public class LoginSiswa : MonoBehaviour
     [SerializeField] private Button loginButton;
     [SerializeField] private TMP_Text statusText;
 
-    [Header("Konfigurasi Server")]
-    [SerializeField]
-    private string loginUrl =
-        "http://localhost/backend/api/login_siswa.php";
+    // Alamat server diatur di ApiConfig.cs.
+    private string loginUrl => ApiConfig.Url("login_siswa.php");
 
     [Header("Scene Setelah Login")]
     [SerializeField] private string nextSceneName = "MainMenu";

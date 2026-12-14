@@ -128,22 +128,10 @@ public class PengirimData : MonoBehaviour
         Runner.StartCoroutine(Runner.KirimJson(url, JsonUtility.ToJson(data), "hasil trap " + data.nomor_trap));
     }
 
-    /// <summary>URL API lain di folder yang sama dengan submitJawabanUrl milik QuizManager.</summary>
+    /// <summary>URL lengkap file API. Alamat server diatur di ApiConfig.cs.</summary>
     public static string UrlApi(string namaFile)
     {
-        QuizManager qm = QuizManager.Instance;
-
-        if (qm == null || string.IsNullOrEmpty(qm.submitJawabanUrl))
-        {
-            return null;
-        }
-
-        string acuan = qm.submitJawabanUrl;
-        int tanya = acuan.IndexOf('?');
-        if (tanya >= 0) acuan = acuan.Substring(0, tanya);
-
-        int garis = acuan.LastIndexOf('/');
-        return garis >= 0 ? acuan.Substring(0, garis + 1) + namaFile : null;
+        return ApiConfig.Url(namaFile);
     }
 
     private static int IdSiswaAktif()
